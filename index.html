@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Haven</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-color: #f5f1ea;
+        color: #3e2c23;
+    }
+
+    /* Navbar */
+    nav {
+        background-color: #3e2c23;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav h1 {
+        color: #fff;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+    }
+
+    nav ul li {
+        margin-left: 20px;
+    }
+
+    nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav ul li a:hover {
+        color: #d9a066;
+    }
+
+    /* Hero */
+    .hero {
+        height: 90vh;
+        background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+    }
+
+    .hero h2 {
+        font-size: 3rem;
+        background: rgba(0,0,0,0.5);
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    /* Sections */
+    section {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #6f4e37;
+    }
+
+    /* Menu */
+    .menu-items {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+
+    .menu-card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Gallery */
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+    }
+
+    .gallery img {
+        width: 100%;
+        border-radius: 10px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    /* Contact */
+    form {
+        max-width: 500px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    input, textarea {
+        margin: 10px 0;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        background-color: #6f4e37;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #3e2c23;
+    }
+
+    /* Footer */
+    footer {
+        background: #3e2c23;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            background: #3e2c23;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>Coffee Haven</h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <h2>Fresh Coffee, Cozy Vibes ☕</h2>
+</section>
+
+<!-- Menu -->
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+        <div class="menu-card">
+            <h3>Espresso</h3>
+            <p>Strong & bold coffee shot</p>
+        </div>
+        <div class="menu-card">
+            <h3>Cappuccino</h3>
+            <p>Creamy and smooth</p>
+        </div>
+        <div class="menu-card">
+            <h3>Latte</h3>
+            <p>Rich milk coffee</p>
+        </div>
+        <div class="menu-card">
+            <h3>Mocha</h3>
+            <p>Chocolate flavored delight</p>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+        <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735">
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Coffee Haven | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
